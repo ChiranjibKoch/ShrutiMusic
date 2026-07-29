@@ -5,17 +5,17 @@ from pyrogram import filters
 
 load_dotenv()
 
-API_ID = int(os.getenv("API_ID"))
-API_HASH = os.getenv("API_HASH")
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-OWNER_ID = int(os.getenv("OWNER_ID", None))
-OWNER_USERNAME = os.getenv("OWNER_USERNAME", "WTF_WhyMeeh")
-BOT_USERNAME = os.getenv("BOT_USERNAME", "ShrutixMusicBot")
+API_ID = int(os.getenv("38138069"))
+API_HASH = os.getenv("2ed313ebcc45cbcf65d1fc736ec71681")
+BOT_TOKEN = os.getenv("8868866271:AAHz_eFiUHYNWhQ74SjHYUQDluJVSxEaO-E")
+OWNER_ID = int(os.getenv("7101011030", None))
+OWNER_USERNAME = os.getenv("OWNER_USERNAME", "@Hero6379")
+BOT_USERNAME = os.getenv("BOT_USERNAME", "Smile468_bot")
 
-MONGO_DB_URI = os.getenv("MONGO_DB_URI", None)
-LOG_GROUP_ID = int(os.getenv("LOG_GROUP_ID", None))
-HEROKU_APP_NAME = os.getenv("HEROKU_APP_NAME")
-HEROKU_API_KEY = os.getenv("HEROKU_API_KEY")
+MONGO_DB_URI = os.getenv("mongodb+srv://misssqn_db_user:Nova01@cluster0.6xxsrwq.mongodb.net/?retryWrites=true&w=majority", None)
+LOG_GROUP_ID = int(os.getenv("-1003992133346", None))
+HEROKU_APP_NAME = os.getenv("hero1")
+HEROKU_API_KEY = os.getenv("HRKU-AAQVlii2_8zxbv39CWoWa7Q9d90Yp2TLqUIG5tVHvN4Q_wVgfcvvEU48")
 
 UPSTREAM_REPO = os.getenv("UPSTREAM_REPO", "https://github.com/NoxxOP/ShrutiMusic")
 UPSTREAM_BRANCH = os.getenv("UPSTREAM_BRANCH", "main")
